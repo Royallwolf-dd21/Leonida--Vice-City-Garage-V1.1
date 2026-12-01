@@ -1,0 +1,8 @@
+{
+  "name": "Vice City Garage",
+  "short_name": "VC Garage",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0e141a",
+  "theme_color": "#101820"
+}
